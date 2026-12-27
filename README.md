@@ -52,20 +52,20 @@ Some of the projects I've had the opportunity to contribute to:
 <table>
   <tr>
     <td align="center" width="33%">
-      <h3>🛒 AmazonDaru</h3>
+      <h3>💊 AmazonDaru</h3>
       <a href="https://amazondaru.ir/">
         <strong>Visit Website ↗</strong>
       </a>
       <br/>
-      <sub>Web Development Project</sub>
+      <sub>Online Pharmacy & Medicine E-Commerce</sub>
     </td>
     <td align="center" width="33%">
-      <h3>🌐 Baklen</h3>
+      <h3>🧴 Baklen</h3>
       <a href="https://baklen.ir/">
         <strong>Visit Website ↗</strong>
       </a>
       <br/>
-      <sub>Web Development Project</sub>
+      <sub>Cleaning Products & Detergents E-Commerce</sub>
     </td>
     <td align="center" width="33%">
       <h3>🕯️ Lunora</h3>
@@ -73,7 +73,7 @@ Some of the projects I've had the opportunity to contribute to:
         <strong>Visit Website ↗</strong>
       </a>
       <br/>
-      <sub>Handmade Candles & Decor E-Commerce</sub>
+      <sub>Handmade Candles & Home Decor E-Commerce</sub>
     </td>
   </tr>
 </table>
