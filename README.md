@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/mobinp11">
-    <img src="https://img.shields.io/badge/GitHub-mobinp11-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="mailto:mobinpanahi06@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
