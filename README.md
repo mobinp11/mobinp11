@@ -1,14 +1,19 @@
 # 👋 Hey, I'm Mobin Panahi
 
-### Python & Django Backend Developer
+### 🐍 Python & Django Backend Developer
 
-I enjoy building web applications, designing backend architectures, and turning ideas into functional products.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Python+Backend+Developer;Django+Developer;Building+Real-World+Applications;Always+Learning+Something+New" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Backend%20Development-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Backend%20Development-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Django-Web%20Development-092E20?style=for-the-badge&logo=django&logoColor=white](https://img.shields.io/badge/Django-Web%20Development-092E20?style=for-the-badge\&logo=django\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-\</p>
+<p align="center">
+  <a href="https://github.com/mobinp11">
+    <img src="https://img.shields.io/badge/GitHub-mobinp11-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="mailto:mobinpanahi06@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
 ---
 
@@ -17,73 +22,90 @@ I enjoy building web applications, designing backend architectures, and turning 
 - 🎓 Computer Engineering Student
 - 🐍 Python & Django Backend Developer
 - ⚙️ Interested in Backend Architecture and Database Design
-- 💻 Building web applications and real-world projects
-- 📚 Always learning and improving my development skills
-
----
-
-## 💼 Projects & Collaborations
-
-Some of the projects I've been involved in:
-
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="33%" align="center">
-&#x20;     \<h3>🛒 AmazonDaru\</h3>
-&#x20;     \<a href="[https://amazondaru.ir/](https://amazondaru.ir/)">
-&#x20;       \<strong>amazondaru.ir\</strong>
-&#x20;     \</a>
-&#x20;     \<p>Web Development Project\</p>
-&#x20;   \</td>
-&#x20;   \<td width="33%" align="center">
-&#x20;     \<h3>🌐 Baklen\</h3>
-&#x20;     \<a href="[https://baklen.ir/](https://baklen.ir/)">
-&#x20;       \<strong>baklen.ir\</strong>
-&#x20;     \</a>
-&#x20;     \<p>Web Development Project\</p>
-&#x20;   \</td>
-&#x20;   \<td width="33%" align="center">
-&#x20;     \<h3>🕯️ Lunora\</h3>
-&#x20;     \<a href="[https://lunora-gallery.ir/](https://lunora-gallery.ir/)">
-&#x20;       \<strong>lunora-gallery.ir\</strong>
-&#x20;     \</a>
-&#x20;     \<p>Handmade Candles & Decor E-Commerce\</p>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+- 🗄️ Experienced in relational database development
+- 💻 Interested in building scalable and maintainable web applications
+- 📚 Continuously learning and improving my engineering skills
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,django,cpp,mysql,sqlite,html,css,js,git,github&perline=5](https://skillicons.dev/icons?i=python,django,cpp,mysql,sqlite,html,css,js,git,github\&perline=5)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,cpp,mysql,sqlite,html,css,js,git,github&perline=5" />
+</p>
 
-**Backend:** Python, Django, Django REST Framework
+| Category | Technologies |
+|---|---|
+| Backend | Python, Django, Django REST Framework |
+| Database | MySQL, SQLite |
+| Frontend | HTML5, CSS3, JavaScript |
+| Tools | Git, GitHub |
 
-**Database:** MySQL, SQLite
+---
 
-**Frontend:** HTML, CSS, JavaScript
+## 💼 Projects & Collaborations
 
-**Other Tools:** Git, GitHub
+Some of the projects I've had the opportunity to contribute to:
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🛒 AmazonDaru</h3>
+      <a href="https://amazondaru.ir/">
+        <strong>Visit Website ↗</strong>
+      </a>
+      <br/>
+      <sub>Web Development Project</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🌐 Baklen</h3>
+      <a href="https://baklen.ir/">
+        <strong>Visit Website ↗</strong>
+      </a>
+      <br/>
+      <sub>Web Development Project</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🕯️ Lunora</h3>
+      <a href="https://lunora-gallery.ir/">
+        <strong>Visit Website ↗</strong>
+      </a>
+      <br/>
+      <sub>Handmade Candles & Decor E-Commerce</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=mobinp11&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=mobinp11\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img width="49%" src="[https://streak-stats.demolab.com?user=mobinp11&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=mobinp11\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=mobinp11&show_icons=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=contributions,all_time_contribs,reviews,prs_merged&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mobinp11&layout=donut&langs_count=8&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
-\<p align="center">   \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mobinp11&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mobinp11\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=mobinp11&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" />
+</p>
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
-\<p align="left">   \<a href="mailto\:mobinpanahi06\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/mobinp11](https://github.com/mobinp11)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="mailto:mobinpanahi06@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/mobinp11">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building, learning, and improving — one commit at a time. 🚀\</i>
-\</p>
+<p align="center">
+  <strong>Building • Learning • Improving</strong>
+  <br/>
+  <i>One commit at a time. 🚀</i>
+</p>
