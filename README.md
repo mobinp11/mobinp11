@@ -38,7 +38,6 @@
 |---|---|
 | Backend | Python, Django, Django REST Framework |
 | Database | MySQL, SQLite |
-| Frontend | HTML5, CSS3, JavaScript |
 | Tools | Git, GitHub |
 
 ---
