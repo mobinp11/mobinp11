@@ -99,7 +99,7 @@ Some of the projects I've had the opportunity to contribute to:
   <a href="mailto:mobinpanahi06@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://t.me/YOUR_TELEGRAM_ID">
+  <a href="https://t.me/Mobin11p">
     <img src="https://img.shields.io/badge/Telegram-Contact%20Me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
   <a href="https://github.com/mobinp11">
